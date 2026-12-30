@@ -1,14 +1,14 @@
 1. brew install git python cmake ninja go qemu
 2. python3 -m venv venv
-	2a. pip install west
-	2b. west init -m https://github.com/zephyrproject-rtos/zephyr
-	2c. pip install --upgrade west && west update
+	- pip install west
+	- west init -m https://github.com/zephyrproject-rtos/zephyr
+	- pip install --upgrade west && west update
 
 5. pip install -r zephyr/scripts/requirements.txt 
 6. west zephyr-export 
 7. cd zephyr
-	6a. west sdk install
-	6b. cd ..
+	- west sdk install
+	- cd ..
 
 8. export QEMU_BIN_PATH="$(brew --prefix qemu)/bin"
 9. west build -p always \
@@ -22,8 +22,8 @@
 https://ipxe.org
 
 10. go version
-	10a. go install github.com/apache/mynewt-mcumgr-cli/mcumgr@latest
-	10b. export PATH="$(go env GOPATH)/bin:$PATH"
+	- go install github.com/apache/mynewt-mcumgr-cli/mcumgr@latest
+	- export PATH="$(go env GOPATH)/bin:$PATH"
 11. mcumgr version
 
 https://docs.zephyrproject.org/latest/services/device_mgmt/mcumgr.html
